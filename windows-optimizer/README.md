@@ -72,3 +72,4 @@ Installs run before removals so winget stays healthy for the whole run.
   need it.
 - Some actions (Edge/Store removal, temp cleanup, services, power) require admin. The tool offers to
   relaunch itself elevated; decline and it simply skips those actions.
+# recommended to TURN OFF virus threat protection, it will remove the exe.
